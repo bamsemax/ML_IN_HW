@@ -9,7 +9,7 @@ services:
       - webnet
 
   prometheus:
-    image: prom/prometheus
+    image: prom/prometheus:v2.40.7
     volumes:
       - ./prometheus.yml:/etc/prometheus/prometheus.yml
     ports:
@@ -18,7 +18,7 @@ services:
       - webnet
 
   grafana:
-    image: grafana/grafana
+    image: grafana/grafana:9.4.2
     volumes:
       - ./grafana/config.ini:/etc/grafana/grafana.ini
       - ./grafana/datasource.yml:/etc/grafana/provisioning/datasources/default.yaml
